@@ -1,0 +1,498 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111;
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: rgba(17, 17, 17, 0.95);
+    z-index: 100;
+    transition: background-color 0.3s;
+}
+
+.navbar h1 {
+    color: red;
+    font-size: 26px;
+}
+
+.navbar span {
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: red;
+}
+
+.navbar .theme-toggle {
+    margin-left: 20px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    font-size: 20px;
+}
+
+/* Navbar dropdown (categories) */
+nav select.options {
+    padding: 6px 12px;
+    border-radius: 5px;
+    background-color: #111;
+    color: white;
+    border: 1px solid red;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 20px;
+    outline: none;
+}
+
+nav select.options option {
+    color: black;
+    background-color: white;
+    padding: 5px 10px;
+}
+
+nav select.options:hover {
+    background-color: #222;
+    border-color: darkred;
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+    background: linear-gradient(to top, #111, transparent),
+        url("https://via.placeholder.com/1200x600") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+    position: relative;
+}
+
+
+.hero-search {
+    display: flex;
+    margin-bottom: 25px;
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 100px;
+}
+
+/* Input */
+.hero-search input {
+    flex: 1;
+    padding: 16px 18px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    border-radius: 8px 0 0 8px; /* only left rounded */
+}
+
+/* Button */
+.hero-search button {
+    padding: 16px 30px;
+    background-color: red;
+    color: white;
+    border: none;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 0 8px 8px 0; /* only right rounded */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hover */
+.hero-search button:hover {
+    background-color: darkred;
+}
+
+
+
+.hero-content {
+    max-width: 400px;
+    z-index: 1;
+}
+
+.hero-content h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+.hero-content button {
+    padding: 12px 25px;
+    margin-right: 10px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+    border-radius: 5px;
+}
+
+.hero-content .primary {
+    background-color: red;
+    color: white;
+}
+
+.hero-content .primary:hover {
+    background-color: darkred;
+}
+
+.hero-content .secondary {
+    background-color: white;
+}
+
+.hero-content .secondary:hover {
+    background-color: #555;
+}
+
+/* Featured book */
+.hero-featured {
+    text-align: center;
+    max-width: 220px;
+    margin-top: 200px;
+}
+
+.hero-featured h3 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.hero-featured img {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.hero-featured img:hover {
+    transform: scale(1.05);
+}
+
+/* Rows */
+.row {
+    margin-top: 40px;
+    padding: 20px 40px;
+}
+
+.row h3 {
+    margin-bottom: 15px;
+}
+
+.row-books {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+.book-card {
+    position: relative;
+    flex: 0 0 auto;
+    width: 160px;
+    cursor: pointer;
+}
+
+.book-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.book-card:hover img {
+    transform: scale(1.15);
+}
+
+/* Overlay info on hover */
+.book-card .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0 0 8px 8px;
+    opacity: 0;
+    transition: all 0.3s;
+}
+
+.book-card:hover .overlay {
+    height: 40px;
+    opacity: 1;
+}
+
+/* Footer */
+footer {
+    background-color: #111;
+    color: #ccc;
+    padding: 40px 20px 20px;
+    font-size: 14px;
+    margin-top: 200px;
+    border-top: 1px solid #333;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-container div {
+    flex: 1 1 200px;
+}
+
+.footer-container h3 {
+    color: red;
+    margin-bottom: 15px;
+}
+
+.footer-container p,
+.footer-container li {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: red;
+}
+
+/* Social icons */
+.footer-social .social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-social .social-icons img {
+    width: 24px;
+    height: 24px;
+    object-fit: fill;
+    transition: transform 0.3s;
+}
+
+.footer-social .social-icons img:hover {
+    transform: scale(1.2);
+}
+
+/* Newsletter */
+.footer-newsletter {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.footer-newsletter input {
+    padding: 10px;
+    width: 250px;
+    max-width: 80%;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+    margin-top: 10px;
+}
+
+
+.footer-newsletter button {
+    padding: 10px 20px;
+    border: none;
+    background-color: red;
+    color: white;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.footer-newsletter button:hover {
+    background-color: darkred;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    margin-top: 20px;
+    text-align: center;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-newsletter input {
+        width: 100%;
+        margin-bottom: 10px;
+        border-radius: 5px;
+    }
+
+    .footer-newsletter button {
+        width: 100%;
+        border-radius: 5px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 40px 20px;
+        height: auto;
+    }
+
+    .hero-featured {
+        position: relative;
+        margin-top: 20px;
+        max-width: 100%;
+    }
+
+    .hero-featured img {
+        width: 150px;
+        height: 220px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    nav select.options {
+        margin-left: 10px;
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+}
+
+#logout-toggle {
+    display: none;
+}
+
+.logout-btn {
+    color: white;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.logout-btn:hover{ 
+    color: red;
+}
+
+.logout-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.logout-box {
+    background: #111;
+    padding: 30px;
+    width: 320px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid red;
+}
+
+.logout-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.logout-actions .cancel {
+    background: #333;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.logout-actions .confirm {
+    background: red;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+}
+
+#logout-toggle:checked ~ .logout-modal {
+    display: flex;
+}
+
+#signin {
+    display: block; /* make it block so width works */
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #e50914, #f6121d);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none; /* remove underline */
+    margin-top: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#signin:hover {
+    background: linear-gradient(135deg, #f6121d, #e50914);
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(229,9,20,0.5);
+}
+
+

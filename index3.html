@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BookFlix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+    <input type="checkbox" id="logout-toggle">
+
+<div class="logout-modal">
+    <div class="logout-box">
+        <h3>Confirm Logout</h3>
+        <p>Are you sure you want to log out?</p>
+
+        <div class="logout-actions">
+            <label for="logout-toggle" class="cancel">No</label>
+            <a href="index.html" class="confirm">Yes</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- Navbar -->
+<!-- Navbar -->
+<header class="navbar">
+    <h1>BOOK<span>FLIX</span></h1>
+    <nav>
+        <a href="#home">Home</a>
+
+        <!-- Categories dropdown -->
+        <select class="options" onchange="if(this.value) location.href=this.value;">
+            <option value="" disabled selected>Categories</option>
+            <option value="#latest-books">Latest</option>
+            <option value="#Programming-books">Programming</option>
+            <option value="#Creativity-books">Creativity</option>
+            <option value="#thriller-books">Thriller</option>
+            <option value="#horror-books">Horror</option>
+            <option value="#action-books">Action</option>
+        </select>
+
+        <a href="#mylist">My List</a>
+        <a href="#contact">Contact Us</a>
+        <label for="logout-toggle" class="logout-btn">Log out</label>
+
+    </nav>
+</header>
+
+
+
+
+
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        
+        <!-- Search Bar -->
+<div class="hero-search">
+    <input type="text" placeholder="Search books, authors, genres...">
+    <button>Search</button>
+</div>
+        <h2>WELCOME BACK ADMIN!</h2>
+        <p>Your next favorite book is just one click away.</p>
+        <button class="primary">Buy Now</button>
+        <button class="secondary">Add to List</button>
+    </div>
+
+    <div class="hero-featured">
+        <h3>THE BEST SELLER OF THE YEAR</h3>
+        <a href="https://www.amazon.com/s?k=the+silent+patient+book&adgrpid=78907564782&hvadid=585479288846&hvdev=c&hvlocphy=9061356&hvnetw=g&hvqmt=e&hvrand=9374952947904953541&hvtargid=kwd-603623756330&hydadcr=28016_14525511&mcid=e57d532c51d83ed1844383a8bd01f20b&tag=hydglogoo-20&ref=pd_sl_6wyopg2z4j_e"  target="-main"><img src="images/b16.jpeg" alt="Featured Book"> </a>
+    </div>
+</section>
+
+<!-- Book Rows -->
+<section class="row" id="Trending-books">
+    <h3>Trending Books</h3>
+    <div class="row-books">
+        <div class="book-card"><a href="https://www.amazon.co.uk/How-Die-Famous-Benjamin-Dean/dp/1398512575" target="-main" ><img src="images/book1.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Return-Sherlock-Holmes-Collins-Classics/dp/0007934424" target="-main"><img src="images/book2.jpeg"></a><div class="overlay">click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Little-Women-Louisa-May-Alcott/dp/1503280292" target="-main"><img src="images/book3.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Lord-Flies-Books/s?k=Lord+of+the+Flies&rh=n%3A283155" target="-main"><img src="images/book4.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/s?k=power+of+your+subconscious+mind&adgrpid=154679013083&hvadid=678785478607&hvdev=c&hvlocphy=9061356&hvnetw=g&hvqmt=b&hvrand=3198282238254525910&hvtargid=kwd-102776783&hydadcr=19920_13561353&mcid=b9bd64e64a193a8694a7ea00e1aaa478&tag=hydglogoo-20&ref=pd_sl_4o4kat0tgp_b" target="-main"><img src="images/book5.jpeg"></a><div class="overlay">Click for details!</div>
+</div>
+    </div>
+</section>
+
+
+
+<section class="row">
+    <h3>Latest</h3>
+    <div class="row-books" id="latest-books">
+        <div class="book-card"><a href="https://www.amazon.com/Witches-Roald-Dahl/dp/014241011X" target="-main"><img src="images/book6.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/All-Quiet-Western-Front-Novel/dp/0449213943" target="-main"><img src="images/book7.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/s?k=a+court+of+mist+and+fury+book&adgrpid=156969404050&hvadid=698050524670&hvdev=c&hvlocphy=9061356&hvnetw=g&hvqmt=e&hvrand=17666280363086862065&hvtargid=kwd-339374141684&hydadcr=14177_13392358&mcid=9a4dd2506b1a30a981d52a99e219bda7&tag=hydglogoo-20&ref=pd_sl_7hyyun66ey_e" target="-main"><img src="images/book8.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/All-Light-We-Cannot-See/dp/1501173219"><img src="images/b9.jpeg" target="-main"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/s?k=atomic+habit+by+james+clear&adgrpid=162212313576&hvadid=698119167494&hvdev=c&hvlocphy=9061356&hvnetw=g&hvqmt=b&hvrand=1543806931231043855&hvtargid=kwd-737920561628&hydadcr=26700_11683232&mcid=beed1ceeecb13134a14206db06e50c87&tag=hydglogoo-20&ref=pd_sl_6jujrx14kh_b" target="-main"><img src="images/b10.jpeg"></a><div class="overlay">Click for details!</div></div>
+    </div>
+</section>
+
+
+
+<section class="row" id="Programming-books">
+    <h3>Programming</h3>
+    <div class="row-books">
+        <div class="book-card"><a href="https://www.amazon.com/Beginners-ultimate-beginners-programming-easily/dp/1689887990/ref=sr_1_3?dib=eyJ2IjoiMSJ9.x_gASWfHwISWpbAGg9O6UrEIzEJKq8aME-6CuCWsnibQVDTTxUmgr6xpFlu_GNaC4KVWIX-Z9KjZfaJLqKYYFw.mTIwbqmVsoY-r-GVV4Q_7ypx0aVhufC3FeDjYNmeoKs&dib_tag=se&qid=1768314831&refinements=p_27%3AErick+Myers&s=books&sr=1-3" target="-main" ><img src="images/pg1.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Python-Programming-Beginners-Hands-Interactive/dp/B0CSY7BL6Q/ref=sr_1_4?dib=eyJ2IjoiMSJ9.q4BJTBL3FeISqAh0xVPR-0mzGXI6A6_l6S0YAf-jWImnAiP22q9N1fjbH4YSVeahqIIBfTlolWHUcu5iKNOVz7NhQxFPXTLXpbnUAaRosOsh_n9GaMFts39pgNCmIfr2_HhTIc6JyEHUfCEIlB75rJwFHt2ulhtrVOqq5QXHJD7UsT9UR8hRP_rhu3Z-nPOk0C6rSB42rQ2V9ssvz9Zf_-l2xvq-5i5IcjAZwxcdNB26ztc9u8s_z4Wl7SrVEitj-RIKeyNGAbb7SzuVLDB-ty1MZ2w5sevsnmuyYT1w9Yc.j1vLPP1Q-82AbLK02aANDEF8rSazFA9dxlrSHw4FTq4&dib_tag=se&keywords=python+books&qid=1768314885&sr=8-4" target="-main"><img src="images/pg2.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Java-Programming-Terrill-Brett-Spell/dp/1590594746" target="-main"><img src="images/pg3.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/HTML-CSS-Design-Build-Websites/dp/1118008189" target="-main"><img src="images/pg4.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/JavaScript-Programming-Beginners-Hands-Step/dp/B0FM3ZZ1C3/ref=sr_1_8?dib=eyJ2IjoiMSJ9.40lJCKcRgBdvuTH7HOcZqAY6V14any_9E0qspTg0pumZuaV4LJJIVaN4mfZ42hd3IplRNzWhxZ-XrWhl64AjAREjgNvxf8X305dNBjVK2FXFvfV9U6hpL0Ed2dTT3ogqRKen0QUWj0gr_z7t7m8ZyJJF1WWr93CQZKvNF40Ai8Y3eHMsOqz4vsE_NdgQyoHHzvs3io2PGWQGOujuQb4ym1POoREZFMRahGpZW_E7Qe4lvcnuwJWx9_cGQsZFoa8Zj6gDg0zFtDhLAuga9QdtVq3Z4WVIio5H5EWDl-Q1TmY.8OJAVCFZaqohW-BRgpQT5uo-8ay-O1c08S_L6J3IcX0&dib_tag=se&keywords=javascript&qid=1768315005&sr=8-8" target="-main"><img src="images/pg5.png"></a><div class="overlay">Click for details!</div></div> <br>
+        
+         
+    </div>
+</section>
+
+
+
+
+<section class="row">
+    <h3>Creativity</h3>
+    <div class="row-books" id="Creativity-books">
+        <div class="book-card"><a href="https://www.amazon.com/s?k=the+forty+rules+of+love+shafak+elif&adgrpid=155964521019&hvadid=681429129788&hvdev=c&hvlocphy=9061356&hvnetw=g&hvqmt=e&hvrand=5356619087941115338&hvtargid=kwd-780523614947&hydadcr=21244_13332226&mcid=a6b128e69fe4340aa292d7e84ec3d6a6&tag=hydglogoo-20&ref=pd_sl_7dxy97f258_e" target="-main"><img src="images/b11.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Five-Secret-Trail-Famous/dp/0340681209" target="-main"><img src="images/b12.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Reluctant-Fundamentalist-Mohsin-Hamid/dp/0156034026" target="-main"><img src="images/b13.jpeg"></a><div class="overlay">Buy Now</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/s?k=the+hunter+tana+french&adgrpid=169414272209&hvadid=711572060560&hvdev=c&hvlocphy=9061356&hvnetw=g&hvqmt=e&hvrand=4643457610156414096&hvtargid=kwd-2115716661085&hydadcr=21210_13499958&mcid=4972d0c0888632aeaf1b645cafe5adef&tag=hydglogoo-20&ref=pd_sl_3eyls2mdiu_e" target="-main"><img src="images/b14.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/s?k=the+psychology+of+the+money&adgrpid=168525070008&hvadid=700655907737&hvdev=c&hvlocphy=9061356&hvnetw=g&hvqmt=e&hvrand=15006310095871576350&hvtargid=kwd-1384002949094&hydadcr=26700_11683232&mcid=7a201c1b4bc93b2fa30fd194305575da&tag=hydglogoo-20&ref=pd_sl_24bqzn21lm_e" target="-main"><img src="images/b15.jpeg"></a><div class="overlay">Click for details!</div></div>
+    </div>
+</section>
+
+
+
+
+<section class="row" id="thriller-books">
+    <h3>Thriller</h3>
+    <div class="row-books">
+        <div class="book-card"><a href="https://www.amazon.com/Then-She-Was-Gone-Novel/dp/1501154656" target="-main" ><img src="images/t1.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Phantom-H-D-Carlton-ebook/dp/B0DDY9JD5M" target="-main"><img src="images/t2.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Night-Caller-John-Lutz/dp/0786031999" target="-main"><img src="images/t3.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Dear-Daughter-Novel-Elizabeth-Little/dp/0143127365" target="-main"><img src="images/t4.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Shutter-Island-Dennis-Lehane/dp/0553824481" target="-main"><img src="images/t5.jpeg"></a><div class="overlay">Click for details!</div></div>
+    </div>
+</section>
+
+
+
+
+<section class="row" id="horror-books">
+    <h3>Horror</h3>
+    <div class="row-books">
+        <div class="book-card"><a href="https://www.amazon.com/Exorcist-Anniversary-William-Peter-Blatty/dp/006209436X" target="-main" ><img src="images/h5.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/SUPERNATURAL-ROMANCE-Horrific-Experience-Paranormal-ebook/dp/B0BKWQZST4" target="-main"><img src="images/h6.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Sleep-Experiment-edge-your-seat-psychological/dp/1988091381" target="-main"><img src="images/h7.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Black-Forest-H-K-Deeb/dp/1547168390" target="-main"><img src="images/h8.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Anathema-Eating-Woods-Keri-Lake-ebook/dp/B0DGHFXML7" target="-main"><img src="images/h9.jpeg"></a><div class="overlay">Click for details!</div></div>
+    </div>
+</section>
+
+
+
+<section class="row" id="action-books">
+    <h3>Action</h3>
+    <div class="row-books">
+        <div class="book-card"><a href="https://www.amazon.com/Project-Hail-Mary/dp/B08GB58KD5/ref=sr_1_1?adgrpid=167438279515&dib=eyJ2IjoiMSJ9.yySuMdzkdO-YtDuKY1bORtjS8bDn2WJPj6GCG48_S-e95Q_4EhRcwOazhheKDLbNzRRS604SZ7J4sS_mMjfi8p7xAZ-5hpqNGs7HNjI9ybRddrp3Y-rdRxz7VycjBCzVEqbVPd4csXYjBmw1q9SR-hbuAD2RZWMcPO4ua8gfbA3yoNSGm7hrLwJM2umFBGKr2YABhC6o_SkHwNsktgez8Xk7M8Im1Cfxx7IdHISudMM.Ox8h5iYza-VGm6ddmfNXrpQ3SGQjVu8yaRfcT0hb-AI&dib_tag=se&hvadid=711771863954&hvdev=c&hvlocphy=9061356&hvnetw=g&hvqmt=e&hvrand=1585047460176111461&hvtargid=kwd-966757245240&hydadcr=19851_13561564&keywords=andy+weir+hail+mary&mcid=7cc9237732943e0092ca0b05350ce91f&qid=1768316446&sr=8-1" target="-main" ><img src="images/a1.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Maker-Magic-Tales-Simple-ebook/dp/B0G6QSJTL5" target="-main"><img src="images/a2.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Magi-Extraction-Protocol-Biblical-Espionage-ebook/dp/B0G62ZFR9F" target="-main"><img src="images/a3.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Clearwater-John-Milton-Book-26-ebook/dp/B0FLPXWHWM" target="-main"><img src="images/a4.jpeg"></a><div class="overlay">Click for details!</div></div>
+        <div class="book-card"><a href="https://www.amazon.com/Twelve-Months-Dresden-Files-Book/dp/B0F2JPKKF7/ref=sr_1_1?adgrpid=166916296028&dib=eyJ2IjoiMSJ9.p5guRCRv9J4cGOwMs0HOxC3CMit85Z9INh0DNm2j1K6sm9W6gVrGT9vQ_oF6BmTe4RcoLBGOiIs_5GgOfwIQZjkkunssRnRNkU8mwyp5QoZ5-Duh9G-m-5z2uo7Ce2_pFMS-sMWZNSQ_-66OI5gC0gvyaygpYZaMRMC0IQd4KdO5DyspufSdgRkFbQCnBRe2PU3mdeOlhAlbwbPkUXb5TNUUkwaO1_O1UNis2SJPt_E.DKLLganT1XuQcr1Xp8EUSEq52kFlKczlpEft3dl1_wA&dib_tag=se&hvadid=689405974044&hvdev=c&hvlocphy=9061356&hvnetw=g&hvqmt=e&hvrand=9453035500739165863&hvtargid=kwd-1959832452668&hydadcr=14173_13392413&keywords=twelve+months+jim+butcher&mcid=cba09db25a20337097b6a960d145803a&qid=1768316609&sr=8-1" target="-main"><img src="images/a5.jpeg"></a><div class="overlay">Click for details!</div></div>
+    </div>
+</section>
+
+
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <!-- About Section -->
+        <div class="footer-about">
+            <h3>About BookFlix</h3>
+            <p>BookFlix is your online hub for exploring and discovering amazing books. 
+               From classics to latest releases, dive into a world of stories waiting for you.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#mylist">My List</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>Email: support@bookflix.com</p>
+            <p>Phone: +92 300 1234567</p>
+            <p>Address: 123 Book Street, Lahore, Pakistan</p>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <a href="#"><img src="images/l2.jpeg" alt="Facebook"></a>
+                <a href="#"><img src="images/l4.png" alt="Twitter"></a>
+                <a href="#"><img src="images/l3.jpeg" alt="Instagram"></a>
+                <a href="#"><img src="images/l5.png" alt="LinkedIn"></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-newsletter">
+        
+        <form>
+            <h3>ThankYou for Subscribing us!</h3>
+        </form>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+        <p>© 2026 BookFlix | Frontend Project | All Rights Reserved</p>
+    </div>
+</footer>
+
+
+
+</body>
+</html>
