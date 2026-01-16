@@ -472,27 +472,3 @@ footer {
     display: flex;
 }
 
-#signin {
-    display: block; /* make it block so width works */
-    width: 100%;
-    padding: 16px;
-    background: linear-gradient(135deg, #e50914, #f6121d);
-    border: none;
-    border-radius: 8px;
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
-    text-align: center;
-    text-decoration: none; /* remove underline */
-    margin-top: 15px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-}
-
-#signin:hover {
-    background: linear-gradient(135deg, #f6121d, #e50914);
-    transform: translateY(-3px) scale(1.02);
-    box-shadow: 0 8px 25px rgba(229,9,20,0.5);
-}
-
-
